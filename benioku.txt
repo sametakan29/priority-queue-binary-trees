@@ -1,0 +1,8 @@
+Bu program, verilen veri dosyasını okuyarak temel veri yapıları üzerinde işlemler gerçekleştirmektedir.
+
+Kullanım:
+- Programı derlemek için makefile kullanılabilir.
+- Gerekli veri dosyası: Data.txt
+
+Öneriler:
+- Hataları önlemek için dosya yollarını ve giriş verilerini kontrol ediniz.
